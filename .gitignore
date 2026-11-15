@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+api/node_modules/
+
+# Build
+dist/
+api/dist/
+build/
+
+# Environment
+.env
+api/.env
+*.local
+
+# Prisma
+api/prisma/*.db
+api/prisma/*.db-journal
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test
+coverage/
