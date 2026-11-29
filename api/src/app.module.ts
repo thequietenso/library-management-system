@@ -9,11 +9,16 @@ import { GenresModule } from './genres/genres.module';
 import { AuthModule } from './auth/auth.module';
 import { UsersModule } from './users/users.module';
 
+import { BorrowRequestsModule } from './borrow-requests/borrow-requests.module';
+import { BookingsModule } from './bookings/bookings.module';
+
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
     PrismaModule,
     PassportModule,
+    BorrowRequestsModule,
+    BookingsModule,
     JwtModule.register({
       global: true,
       secret: process.env.JWT_SECRET || 'dev-secret-change-me',
